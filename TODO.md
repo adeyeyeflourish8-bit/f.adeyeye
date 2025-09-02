@@ -1,0 +1,4 @@
+- [ ] Update index.html: Change title to "Scientific Calculator", add scientific buttons (sin, cos, tan, log, ln, sqrt, pi, e, ^)
+- [ ] Update style.css: Adjust button grid to 5 columns to fit more buttons
+- [ ] Update script.js: Add handlers for scientific functions, modify calculate to handle them
+- [ ] Test the calculator with scientific functions
